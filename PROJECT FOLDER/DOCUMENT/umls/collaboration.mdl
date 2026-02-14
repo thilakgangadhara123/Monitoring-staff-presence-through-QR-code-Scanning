@@ -1,0 +1,1126 @@
+
+(object Petal
+    version    	42
+    _written   	"Rose 4.5.8054a"
+    charSet    	0)
+
+(object Design "Logical View"
+    is_unit    	TRUE
+    is_loaded  	TRUE
+    quid       	"63682C0A00F6"
+    defaults   	(object defaults
+	rightMargin 	0.250000
+	leftMargin 	0.250000
+	topMargin  	0.250000
+	bottomMargin 	0.500000
+	pageOverlap 	0.250000
+	clipIconLabels 	TRUE
+	autoResize 	TRUE
+	snapToGrid 	TRUE
+	gridX      	16
+	gridY      	16
+	defaultFont 	(object Font
+	    size       	10
+	    face       	"Arial"
+	    bold       	FALSE
+	    italics    	FALSE
+	    underline  	FALSE
+	    strike     	FALSE
+	    color      	0
+	    default_color 	TRUE)
+	showMessageNum 	1
+	showClassOfObject 	TRUE
+	notation   	"Unified")
+    root_usecase_package 	(object Class_Category "Use Case View"
+	quid       	"63682C0A00F8"
+	exportControl 	"Public"
+	global     	TRUE
+	logical_models 	(list unit_reference_list)
+	logical_presentations 	(list unit_reference_list
+	    (object UseCaseDiagram "Main"
+		quid       	"63682C0A0184"
+		title      	"Main"
+		zoom       	100
+		max_height 	28350
+		max_width  	21600
+		origin_x   	0
+		origin_y   	0
+		items      	(list diagram_item_list))))
+    root_category 	(object Class_Category "Logical View"
+	quid       	"63682C0A00F7"
+	exportControl 	"Public"
+	global     	TRUE
+	subsystem  	"Component View"
+	quidu      	"63682C0A00F9"
+	logical_models 	(list unit_reference_list
+	    (object Mechanism @1
+		logical_models 	(list unit_reference_list
+		    (object Object "Admin"
+			quid       	"63682C1E0033"
+			collaborators 	(list link_list
+			    (object Link
+				quid       	"63682C38016C"
+				supplier   	"Application"
+				quidu      	"63682C250256"
+				messages   	(list Messages
+				    (object Message "login"
+					quid       	"63682C38016D"
+					frequency  	"Aperiodic"
+					synchronization 	"Simple"
+					dir        	"FromClientToSupplier"
+					sequence   	""
+					ordinal    	0)
+				    (object Message "addEmployees"
+					quid       	"63682C42037F"
+					frequency  	"Aperiodic"
+					synchronization 	"Simple"
+					dir        	"FromClientToSupplier"
+					sequence   	""
+					ordinal    	1)
+				    (object Message "viewAllEmployees"
+					quid       	"63682C4B0057"
+					frequency  	"Aperiodic"
+					synchronization 	"Simple"
+					dir        	"FromClientToSupplier"
+					sequence   	""
+					ordinal    	2)
+				    (object Message "generateQRCode"
+					quid       	"63682C5303A3"
+					frequency  	"Aperiodic"
+					synchronization 	"Simple"
+					dir        	"FromClientToSupplier"
+					sequence   	""
+					ordinal    	3)
+				    (object Message "viewAllRequestAndVerify"
+					quid       	"63682C7001DE"
+					frequency  	"Aperiodic"
+					synchronization 	"Simple"
+					dir        	"FromClientToSupplier"
+					sequence   	""
+					ordinal    	5)
+				    (object Message "viewAllEmployeesAttendance"
+					quid       	"63682CB90057"
+					frequency  	"Aperiodic"
+					synchronization 	"Simple"
+					dir        	"FromClientToSupplier"
+					sequence   	""
+					ordinal    	11)))
+			    (object Link
+				quid       	"63682CC601ED"
+				supplier   	"Admin"
+				quidu      	"63682C1E0033"
+				messages   	(list Messages
+				    (object Message "logout"
+					quid       	"63682CC601EE"
+					frequency  	"Aperiodic"
+					synchronization 	"Simple"
+					dir        	"FromClientToSupplier"
+					sequence   	""
+					ordinal    	12))))
+			persistence 	"Transient"
+			multi      	FALSE)
+		    (object Object "User"
+			quid       	"63682C2200FE"
+			collaborators 	(list link_list
+			    (object Link
+				quid       	"63682C66024B"
+				supplier   	"Admin"
+				quidu      	"63682C1E0033"
+				messages   	(list Messages
+				    (object Message "verificationRequest"
+					quid       	"63682C66024C"
+					frequency  	"Aperiodic"
+					synchronization 	"Simple"
+					dir        	"FromClientToSupplier"
+					sequence   	""
+					ordinal    	4)))
+			    (object Link
+				quid       	"63682C7C00A5"
+				supplier   	"Application"
+				quidu      	"63682C250256"
+				messages   	(list Messages
+				    (object Message "loginWithMobile"
+					quid       	"63682C7C00A6"
+					frequency  	"Aperiodic"
+					synchronization 	"Simple"
+					dir        	"FromClientToSupplier"
+					sequence   	""
+					ordinal    	6)
+				    (object Message "captureQRCode"
+					quid       	"63682C8A01CE"
+					frequency  	"Aperiodic"
+					synchronization 	"Simple"
+					dir        	"FromClientToSupplier"
+					sequence   	""
+					ordinal    	7)
+				    (object Message "runWebcam"
+					quid       	"63682C980057"
+					frequency  	"Aperiodic"
+					synchronization 	"Simple"
+					dir        	"FromClientToSupplier"
+					sequence   	""
+					ordinal    	8)
+				    (object Message "scanQRCode"
+					quid       	"63682CA501FD"
+					frequency  	"Aperiodic"
+					synchronization 	"Simple"
+					dir        	"FromClientToSupplier"
+					sequence   	""
+					ordinal    	9)
+				    (object Message "viewAttendance"
+					quid       	"63682CB002F7"
+					frequency  	"Aperiodic"
+					synchronization 	"Simple"
+					dir        	"FromClientToSupplier"
+					sequence   	""
+					ordinal    	10)))
+			    (object Link
+				quid       	"63682CCA0170"
+				supplier   	"User"
+				quidu      	"63682C2200FE"
+				messages   	(list Messages
+				    (object Message "logout"
+					quid       	"63682CCA0171"
+					frequency  	"Aperiodic"
+					synchronization 	"Simple"
+					dir        	"FromClientToSupplier"
+					sequence   	""
+					ordinal    	13))))
+			persistence 	"Transient"
+			multi      	FALSE)
+		    (object Object "Application"
+			quid       	"63682C250256"
+			persistence 	"Transient"
+			multi      	FALSE))))
+	logical_presentations 	(list unit_reference_list
+	    (object ClassDiagram "Main"
+		quid       	"63682C0A0116"
+		title      	"Main"
+		zoom       	100
+		max_height 	28350
+		max_width  	21600
+		origin_x   	0
+		origin_y   	0
+		items      	(list diagram_item_list))
+	    (object InteractionDiagram "sequence"
+		mechanism_ref 	@1
+		quid       	"63682C1701C2"
+		title      	"sequence"
+		zoom       	100
+		max_height 	28350
+		max_width  	21600
+		origin_x   	0
+		origin_y   	1416
+		items      	(list diagram_item_list
+		    (object InterObjView "Admin" @2
+			location   	(448, 224)
+			font       	(object Font
+			    underline  	TRUE)
+			label      	(object ItemLabel
+			    Parent_View 	@2
+			    location   	(448, 224)
+			    fill_color 	12058623
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	282
+			    justify    	0
+			    label      	"Admin")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	12058623
+			quidu      	"63682C1E0033"
+			width      	300
+			height     	2529
+			icon_height 	0
+			icon_width 	0
+			annotation 	1
+			Focus_Of_Control 	(object Focus_Of_Control "" @3
+			    location   	(448, 368)
+			    line_color 	3342489
+			    InterObjView 	@2
+			    height     	120
+			    y_coord    	60
+			    Nested     	FALSE)
+			Focus_Of_Control 	(object Focus_Of_Control "" @4
+			    location   	(448, 528)
+			    line_color 	3342489
+			    InterObjView 	@2
+			    height     	120
+			    y_coord    	60
+			    Nested     	FALSE)
+			Focus_Of_Control 	(object Focus_Of_Control "" @5
+			    location   	(448, 704)
+			    line_color 	3342489
+			    InterObjView 	@2
+			    height     	120
+			    y_coord    	60
+			    Nested     	FALSE)
+			Focus_Of_Control 	(object Focus_Of_Control "" @6
+			    location   	(448, 880)
+			    line_color 	3342489
+			    InterObjView 	@2
+			    height     	120
+			    y_coord    	60
+			    Nested     	FALSE)
+			Focus_Of_Control 	(object Focus_Of_Control "" @7
+			    location   	(448, 1072)
+			    line_color 	3342489
+			    InterObjView 	@2
+			    height     	60
+			    y_coord    	0
+			    Nested     	FALSE)
+			Focus_Of_Control 	(object Focus_Of_Control "" @8
+			    location   	(448, 1280)
+			    line_color 	3342489
+			    InterObjView 	@2
+			    height     	120
+			    y_coord    	60
+			    Nested     	FALSE)
+			Focus_Of_Control 	(object Focus_Of_Control "" @9
+			    location   	(448, 2256)
+			    line_color 	3342489
+			    InterObjView 	@2
+			    height     	120
+			    y_coord    	60
+			    Nested     	FALSE)
+			Focus_Of_Control 	(object Focus_Of_Control "" @10
+			    location   	(448, 2448)
+			    line_color 	3342489
+			    InterObjView 	@2
+			    height     	152
+			    y_coord    	92
+			    Nested     	FALSE))
+		    (object InterObjView "User" @11
+			location   	(1200, 224)
+			font       	(object Font
+			    underline  	TRUE)
+			label      	(object ItemLabel
+			    Parent_View 	@11
+			    location   	(1200, 224)
+			    fill_color 	12058623
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	282
+			    justify    	0
+			    label      	"User")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	12058623
+			quidu      	"63682C2200FE"
+			width      	300
+			height     	2529
+			icon_height 	0
+			icon_width 	0
+			annotation 	1
+			Focus_Of_Control 	(object Focus_Of_Control "" @12
+			    location   	(1200, 1072)
+			    line_color 	3342489
+			    InterObjView 	@11
+			    height     	120
+			    y_coord    	60
+			    Nested     	FALSE)
+			Focus_Of_Control 	(object Focus_Of_Control "" @13
+			    location   	(1200, 1424)
+			    line_color 	3342489
+			    InterObjView 	@11
+			    height     	120
+			    y_coord    	60
+			    Nested     	FALSE)
+			Focus_Of_Control 	(object Focus_Of_Control "" @14
+			    location   	(1200, 1584)
+			    line_color 	3342489
+			    InterObjView 	@11
+			    height     	120
+			    y_coord    	60
+			    Nested     	FALSE)
+			Focus_Of_Control 	(object Focus_Of_Control "" @15
+			    location   	(1200, 1760)
+			    line_color 	3342489
+			    InterObjView 	@11
+			    height     	120
+			    y_coord    	60
+			    Nested     	FALSE)
+			Focus_Of_Control 	(object Focus_Of_Control "" @16
+			    location   	(1200, 1920)
+			    line_color 	3342489
+			    InterObjView 	@11
+			    height     	120
+			    y_coord    	60
+			    Nested     	FALSE)
+			Focus_Of_Control 	(object Focus_Of_Control "" @17
+			    location   	(1200, 2064)
+			    line_color 	3342489
+			    InterObjView 	@11
+			    height     	120
+			    y_coord    	60
+			    Nested     	FALSE)
+			Focus_Of_Control 	(object Focus_Of_Control "" @18
+			    location   	(1200, 2512)
+			    line_color 	3342489
+			    InterObjView 	@11
+			    height     	152
+			    y_coord    	92
+			    Nested     	FALSE))
+		    (object InterObjView "Application" @19
+			location   	(2096, 224)
+			font       	(object Font
+			    underline  	TRUE)
+			label      	(object ItemLabel
+			    Parent_View 	@19
+			    location   	(2096, 224)
+			    fill_color 	12058623
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	282
+			    justify    	0
+			    label      	"Application")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	12058623
+			quidu      	"63682C250256"
+			width      	300
+			height     	2529
+			icon_height 	0
+			icon_width 	0
+			annotation 	1
+			Focus_Of_Control 	(object Focus_Of_Control "" @20
+			    location   	(2096, 368)
+			    line_color 	3342489
+			    InterObjView 	@19
+			    height     	60
+			    y_coord    	0
+			    Nested     	FALSE)
+			Focus_Of_Control 	(object Focus_Of_Control "" @21
+			    location   	(2096, 528)
+			    line_color 	3342489
+			    InterObjView 	@19
+			    height     	60
+			    y_coord    	0
+			    Nested     	FALSE)
+			Focus_Of_Control 	(object Focus_Of_Control "" @22
+			    location   	(2096, 704)
+			    line_color 	3342489
+			    InterObjView 	@19
+			    height     	60
+			    y_coord    	0
+			    Nested     	FALSE)
+			Focus_Of_Control 	(object Focus_Of_Control "" @23
+			    location   	(2096, 880)
+			    line_color 	3342489
+			    InterObjView 	@19
+			    height     	60
+			    y_coord    	0
+			    Nested     	FALSE)
+			Focus_Of_Control 	(object Focus_Of_Control "" @24
+			    location   	(2096, 1280)
+			    line_color 	3342489
+			    InterObjView 	@19
+			    height     	60
+			    y_coord    	0
+			    Nested     	FALSE)
+			Focus_Of_Control 	(object Focus_Of_Control "" @25
+			    location   	(2096, 1424)
+			    line_color 	3342489
+			    InterObjView 	@19
+			    height     	60
+			    y_coord    	0
+			    Nested     	FALSE)
+			Focus_Of_Control 	(object Focus_Of_Control "" @26
+			    location   	(2096, 1584)
+			    line_color 	3342489
+			    InterObjView 	@19
+			    height     	60
+			    y_coord    	0
+			    Nested     	FALSE)
+			Focus_Of_Control 	(object Focus_Of_Control "" @27
+			    location   	(2096, 1760)
+			    line_color 	3342489
+			    InterObjView 	@19
+			    height     	60
+			    y_coord    	0
+			    Nested     	FALSE)
+			Focus_Of_Control 	(object Focus_Of_Control "" @28
+			    location   	(2096, 1920)
+			    line_color 	3342489
+			    InterObjView 	@19
+			    height     	60
+			    y_coord    	0
+			    Nested     	FALSE)
+			Focus_Of_Control 	(object Focus_Of_Control "" @29
+			    location   	(2096, 2064)
+			    line_color 	3342489
+			    InterObjView 	@19
+			    height     	60
+			    y_coord    	0
+			    Nested     	FALSE)
+			Focus_Of_Control 	(object Focus_Of_Control "" @30
+			    location   	(2096, 2256)
+			    line_color 	3342489
+			    InterObjView 	@19
+			    height     	60
+			    y_coord    	0
+			    Nested     	FALSE))
+		    (object InterMessView "" @31
+			location   	(0, 368)
+			label      	(object SegLabel @32
+			    Parent_View 	@31
+			    location   	(780, 326)
+			    quidu      	"63682C38016D"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	81
+			    justify    	0
+			    label      	"login"
+			    pctDist    	0.195545
+			    height     	43
+			    orientation 	0)
+			line_color 	3342489
+			client     	@2
+			supplier   	@19
+			Focus_Src  	@3
+			Focus_Entry 	@20
+			origin     	(464, 368)
+			terminus   	(2080, 368)
+			ordinal    	0)
+		    (object InterMessView "" @33
+			location   	(0, 528)
+			label      	(object SegLabel @34
+			    Parent_View 	@33
+			    location   	(808, 501)
+			    quidu      	"63682C42037F"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	260
+			    justify    	0
+			    label      	"addEmployees"
+			    pctDist    	0.213490
+			    height     	28
+			    orientation 	0)
+			line_color 	3342489
+			client     	@2
+			supplier   	@19
+			Focus_Src  	@4
+			Focus_Entry 	@21
+			origin     	(464, 528)
+			terminus   	(2080, 528)
+			ordinal    	1)
+		    (object InterMessView "" @35
+			location   	(0, 704)
+			label      	(object SegLabel @36
+			    Parent_View 	@35
+			    location   	(774, 679)
+			    quidu      	"63682C4B0057"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	316
+			    justify    	0
+			    label      	"viewAllEmployees"
+			    pctDist    	0.192450
+			    height     	26
+			    orientation 	0)
+			line_color 	3342489
+			client     	@2
+			supplier   	@19
+			Focus_Src  	@5
+			Focus_Entry 	@22
+			origin     	(464, 704)
+			terminus   	(2080, 704)
+			ordinal    	2)
+		    (object InterMessView "" @37
+			location   	(0, 880)
+			label      	(object SegLabel @38
+			    Parent_View 	@37
+			    location   	(759, 854)
+			    quidu      	"63682C5303A3"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	300
+			    justify    	0
+			    label      	"generateQRCode"
+			    pctDist    	0.182550
+			    height     	27
+			    orientation 	0)
+			line_color 	3342489
+			client     	@2
+			supplier   	@19
+			Focus_Src  	@6
+			Focus_Entry 	@23
+			origin     	(464, 880)
+			terminus   	(2080, 880)
+			ordinal    	3)
+		    (object InterMessView "" @39
+			location   	(0, 1072)
+			label      	(object SegLabel @40
+			    Parent_View 	@39
+			    location   	(824, 1028)
+			    quidu      	"63682C66024C"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	325
+			    justify    	0
+			    label      	"verificationRequest"
+			    pctDist    	0.500000
+			    height     	45
+			    orientation 	1)
+			line_color 	3342489
+			client     	@11
+			supplier   	@2
+			Focus_Src  	@12
+			Focus_Entry 	@7
+			origin     	(1184, 1072)
+			terminus   	(464, 1072)
+			ordinal    	4)
+		    (object InterMessView "" @41
+			location   	(0, 1280)
+			label      	(object SegLabel @42
+			    Parent_View 	@41
+			    location   	(791, 1239)
+			    quidu      	"63682C7001DE"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	432
+			    justify    	0
+			    label      	"viewAllRequestAndVerify"
+			    pctDist    	0.202970
+			    height     	42
+			    orientation 	0)
+			line_color 	3342489
+			client     	@2
+			supplier   	@19
+			Focus_Src  	@8
+			Focus_Entry 	@24
+			origin     	(464, 1280)
+			terminus   	(2080, 1280)
+			ordinal    	5)
+		    (object InterMessView "" @43
+			location   	(0, 1424)
+			label      	(object SegLabel @44
+			    Parent_View 	@43
+			    location   	(1648, 1380)
+			    quidu      	"63682C7C00A6"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	278
+			    justify    	0
+			    label      	"loginWithMobile"
+			    pctDist    	0.500000
+			    height     	45
+			    orientation 	0)
+			line_color 	3342489
+			client     	@11
+			supplier   	@19
+			Focus_Src  	@13
+			Focus_Entry 	@25
+			origin     	(1216, 1424)
+			terminus   	(2080, 1424)
+			ordinal    	6)
+		    (object InterMessView "" @45
+			location   	(0, 1584)
+			label      	(object SegLabel @46
+			    Parent_View 	@45
+			    location   	(1648, 1540)
+			    quidu      	"63682C8A01CE"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	278
+			    justify    	0
+			    label      	"captureQRCode"
+			    pctDist    	0.500000
+			    height     	45
+			    orientation 	0)
+			line_color 	3342489
+			client     	@11
+			supplier   	@19
+			Focus_Src  	@14
+			Focus_Entry 	@26
+			origin     	(1216, 1584)
+			terminus   	(2080, 1584)
+			ordinal    	7)
+		    (object InterMessView "" @47
+			location   	(0, 1760)
+			label      	(object SegLabel @48
+			    Parent_View 	@47
+			    location   	(1648, 1716)
+			    quidu      	"63682C980057"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	213
+			    justify    	0
+			    label      	"runWebcam"
+			    pctDist    	0.500000
+			    height     	45
+			    orientation 	0)
+			line_color 	3342489
+			client     	@11
+			supplier   	@19
+			Focus_Src  	@15
+			Focus_Entry 	@27
+			origin     	(1216, 1760)
+			terminus   	(2080, 1760)
+			ordinal    	8)
+		    (object InterMessView "" @49
+			location   	(0, 1920)
+			label      	(object SegLabel @50
+			    Parent_View 	@49
+			    location   	(1648, 1876)
+			    quidu      	"63682CA501FD"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	235
+			    justify    	0
+			    label      	"scanQRCode"
+			    pctDist    	0.500000
+			    height     	45
+			    orientation 	0)
+			line_color 	3342489
+			client     	@11
+			supplier   	@19
+			Focus_Src  	@16
+			Focus_Entry 	@28
+			origin     	(1216, 1920)
+			terminus   	(2080, 1920)
+			ordinal    	9)
+		    (object InterMessView "" @51
+			location   	(0, 2064)
+			label      	(object SegLabel @52
+			    Parent_View 	@51
+			    location   	(1648, 2020)
+			    quidu      	"63682CB002F7"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	272
+			    justify    	0
+			    label      	"viewAttendance"
+			    pctDist    	0.500000
+			    height     	45
+			    orientation 	0)
+			line_color 	3342489
+			client     	@11
+			supplier   	@19
+			Focus_Src  	@17
+			Focus_Entry 	@29
+			origin     	(1216, 2064)
+			terminus   	(2080, 2064)
+			ordinal    	10)
+		    (object InterMessView "" @53
+			location   	(0, 2256)
+			label      	(object SegLabel @54
+			    Parent_View 	@53
+			    location   	(806, 2230)
+			    quidu      	"63682CB90057"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	516
+			    justify    	0
+			    label      	"viewAllEmployeesAttendance"
+			    pctDist    	0.211634
+			    height     	27
+			    orientation 	0)
+			line_color 	3342489
+			client     	@2
+			supplier   	@19
+			Focus_Src  	@9
+			Focus_Entry 	@30
+			origin     	(464, 2256)
+			terminus   	(2080, 2256)
+			ordinal    	11)
+		    (object SelfMessView "" @55
+			location   	(0, 2480)
+			label      	(object SegLabel @56
+			    Parent_View 	@55
+			    location   	(539, 2436)
+			    quidu      	"63682CC601EE"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	106
+			    justify    	0
+			    label      	"logout"
+			    pctDist    	0.500000
+			    height     	45
+			    orientation 	0)
+			line_color 	3342489
+			client     	@2
+			supplier   	@2
+			Focus_Src  	@10
+			origin     	(464, 2480)
+			terminus   	(614, 2480)
+			ordinal    	12)
+		    (object SelfMessView "" @57
+			location   	(0, 2544)
+			label      	(object SegLabel @58
+			    Parent_View 	@57
+			    location   	(1291, 2500)
+			    quidu      	"63682CCA0171"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	106
+			    justify    	0
+			    label      	"logout"
+			    pctDist    	0.500000
+			    height     	45
+			    orientation 	0)
+			line_color 	3342489
+			client     	@11
+			supplier   	@11
+			Focus_Src  	@18
+			origin     	(1216, 2544)
+			terminus   	(1366, 2544)
+			ordinal    	13)))
+	    (object ObjectDiagram "sequence"
+		mechanism_ref 	@1
+		quid       	"63682CD8023B"
+		title      	"sequence"
+		zoom       	100
+		max_height 	28350
+		max_width  	21600
+		origin_x   	0
+		origin_y   	0
+		items      	(list diagram_item_list
+		    (object ObjectView "Admin" @59
+			location   	(176, 384)
+			font       	(object Font
+			    underline  	TRUE)
+			label      	(object ItemLabel
+			    Parent_View 	@59
+			    location   	(95, 333)
+			    fill_color 	12058623
+			    nlines     	2
+			    max_width  	162
+			    justify    	0
+			    label      	"Admin")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	12058623
+			quidu      	"63682C1E0033"
+			height     	126
+			annotation 	4
+			autoResize 	TRUE
+			subobjects 	0
+			x_offset   	0.000000
+			y_offset   	0.000000)
+		    (object ObjectView "User" @60
+			location   	(1824, 416)
+			font       	(object Font
+			    underline  	TRUE)
+			label      	(object ItemLabel
+			    Parent_View 	@60
+			    location   	(1743, 365)
+			    fill_color 	12058623
+			    nlines     	2
+			    max_width  	162
+			    justify    	0
+			    label      	"User")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	12058623
+			quidu      	"63682C2200FE"
+			height     	126
+			annotation 	4
+			autoResize 	TRUE
+			subobjects 	0
+			x_offset   	0.000000
+			y_offset   	0.000000)
+		    (object ObjectView "Application" @61
+			location   	(912, 1120)
+			font       	(object Font
+			    underline  	TRUE)
+			label      	(object ItemLabel
+			    Parent_View 	@61
+			    location   	(831, 1069)
+			    fill_color 	12058623
+			    nlines     	2
+			    max_width  	162
+			    justify    	0
+			    label      	"Application")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	12058623
+			quidu      	"63682C250256"
+			height     	126
+			annotation 	4
+			autoResize 	TRUE
+			subobjects 	0
+			x_offset   	0.000000
+			y_offset   	0.000000)
+		    (object LinkSelfView "" @62
+			location   	(176, 171)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"63682CC601ED"
+			client     	@59
+			supplier   	@59
+			line_style 	0)
+		    (object LinkSelfView "" @63
+			location   	(1824, 203)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"63682CCA0170"
+			client     	@60
+			supplier   	@60
+			line_style 	0)
+		    (object MessView "" @64
+			location   	(176, 127)
+			line_color 	3342489
+			label      	(object SegLabel @65
+			    Parent_View 	@64
+			    location   	(176, 83)
+			    quidu      	"63682CC601EE"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	172
+			    justify    	0
+			    label      	"logout"
+			    pctDist    	0.500000
+			    height     	45
+			    orientation 	0)
+			object_arc 	@62
+			pctDist    	0.500000
+			height     	45
+			orientation 	0
+			dir        	1
+			origin     	(116, 127)
+			terminus   	(236, 127))
+		    (object MessView "" @66
+			location   	(1824, 159)
+			line_color 	3342489
+			label      	(object SegLabel @67
+			    Parent_View 	@66
+			    location   	(1824, 115)
+			    quidu      	"63682CCA0171"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	172
+			    justify    	0
+			    label      	"logout"
+			    pctDist    	0.500000
+			    height     	45
+			    orientation 	0)
+			object_arc 	@63
+			pctDist    	0.500000
+			height     	45
+			orientation 	0
+			dir        	1
+			origin     	(1764, 159)
+			terminus   	(1884, 159))
+		    (object LinkView "" @68
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"63682C38016C"
+			client     	@59
+			supplier   	@61
+			line_style 	0)
+		    (object MessView "" @69
+			location   	(576, 721)
+			line_color 	3342489
+			label      	(object SegLabel @70
+			    Parent_View 	@69
+			    location   	(608, 455)
+			    quidu      	"63682C38016D"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	125
+			    justify    	0
+			    label      	"login"
+			    pctDist    	0.500000
+			    height     	45
+			    orientation 	0)
+			label      	(object SegLabel @71
+			    Parent_View 	@69
+			    location   	(608, 502)
+			    quidu      	"63682C42037F"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	306
+			    justify    	0
+			    label      	"addEmployees"
+			    pctDist    	0.500000
+			    height     	45
+			    orientation 	0)
+			label      	(object SegLabel @72
+			    Parent_View 	@69
+			    location   	(608, 549)
+			    quidu      	"63682C4B0057"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	363
+			    justify    	0
+			    label      	"viewAllEmployees"
+			    pctDist    	0.500000
+			    height     	45
+			    orientation 	0)
+			label      	(object SegLabel @73
+			    Parent_View 	@69
+			    location   	(608, 596)
+			    quidu      	"63682C5303A3"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	344
+			    justify    	0
+			    label      	"generateQRCode"
+			    pctDist    	0.500000
+			    height     	45
+			    orientation 	0)
+			label      	(object SegLabel @74
+			    Parent_View 	@69
+			    location   	(608, 643)
+			    quidu      	"63682C7001DE"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	475
+			    justify    	0
+			    label      	"viewAllRequestAndVerify"
+			    pctDist    	0.500000
+			    height     	45
+			    orientation 	0)
+			label      	(object SegLabel @75
+			    Parent_View 	@69
+			    location   	(608, 690)
+			    quidu      	"63682CB90057"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	581
+			    justify    	0
+			    label      	"viewAllEmployeesAttendance"
+			    pctDist    	0.500000
+			    height     	45
+			    orientation 	0)
+			object_arc 	@68
+			pctDist    	0.500000
+			height     	45
+			orientation 	0
+			dir        	1
+			origin     	(534, 679)
+			terminus   	(618, 763))
+		    (object LinkView "" @76
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"63682C66024B"
+			client     	@60
+			supplier   	@59
+			line_style 	0)
+		    (object MessView "" @77
+			location   	(1000, 445)
+			line_color 	3342489
+			label      	(object SegLabel @78
+			    Parent_View 	@77
+			    location   	(1000, 490)
+			    quidu      	"63682C66024C"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	369
+			    justify    	0
+			    label      	"verificationRequest"
+			    pctDist    	0.500000
+			    height     	45
+			    orientation 	0)
+			object_arc 	@76
+			pctDist    	0.500000
+			height     	45
+			orientation 	0
+			dir        	1
+			origin     	(1059, 445)
+			terminus   	(941, 445))
+		    (object LinkView "" @79
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"63682C7C00A5"
+			client     	@60
+			supplier   	@61
+			line_style 	0)
+		    (object MessView "" @80
+			location   	(1393, 804)
+			line_color 	3342489
+			label      	(object SegLabel @81
+			    Parent_View 	@80
+			    location   	(1421, 839)
+			    quidu      	"63682C7C00A6"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	322
+			    justify    	0
+			    label      	"loginWithMobile"
+			    pctDist    	0.500000
+			    height     	45
+			    orientation 	0)
+			label      	(object SegLabel @82
+			    Parent_View 	@80
+			    location   	(1421, 886)
+			    quidu      	"63682C8A01CE"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	325
+			    justify    	0
+			    label      	"captureQRCode"
+			    pctDist    	0.500000
+			    height     	45
+			    orientation 	0)
+			label      	(object SegLabel @83
+			    Parent_View 	@80
+			    location   	(1421, 933)
+			    quidu      	"63682C980057"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	256
+			    justify    	0
+			    label      	"runWebcam"
+			    pctDist    	0.500000
+			    height     	45
+			    orientation 	0)
+			label      	(object SegLabel @84
+			    Parent_View 	@80
+			    location   	(1421, 980)
+			    quidu      	"63682CA501FD"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	300
+			    justify    	0
+			    label      	"scanQRCode"
+			    pctDist    	0.500000
+			    height     	45
+			    orientation 	0)
+			label      	(object SegLabel @85
+			    Parent_View 	@80
+			    location   	(1421, 1027)
+			    quidu      	"63682CB002F7"
+			    anchor_loc 	1
+			    nlines     	1
+			    max_width  	334
+			    justify    	0
+			    label      	"viewAttendance"
+			    pctDist    	0.500000
+			    height     	45
+			    orientation 	0)
+			object_arc 	@79
+			pctDist    	0.500000
+			height     	45
+			orientation 	0
+			dir        	1
+			origin     	(1440, 767)
+			terminus   	(1346, 841))))))
+    root_subsystem 	(object SubSystem "Component View"
+	quid       	"63682C0A00F9"
+	physical_models 	(list unit_reference_list)
+	physical_presentations 	(list unit_reference_list
+	    (object Module_Diagram "Main"
+		quid       	"63682C0A0183"
+		title      	"Main"
+		zoom       	100
+		max_height 	28350
+		max_width  	21600
+		origin_x   	0
+		origin_y   	0
+		items      	(list diagram_item_list))))
+    process_structure 	(object Processes
+	quid       	"63682C0A00FA"
+	ProcsNDevs 	(list
+	    (object Process_Diagram "Deployment View"
+		quid       	"63682C0A00FC"
+		title      	"Deployment View"
+		zoom       	100
+		max_height 	28350
+		max_width  	21600
+		origin_x   	0
+		origin_y   	0
+		items      	(list diagram_item_list))))
+    properties 	(object Properties
+	quid       	"63682C0A00FB"))

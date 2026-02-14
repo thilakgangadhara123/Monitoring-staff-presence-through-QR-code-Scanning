@@ -1,0 +1,445 @@
+
+(object Petal
+    version    	42
+    _written   	"Rose 4.5.8054a"
+    charSet    	0)
+
+(object Design "Logical View"
+    is_unit    	TRUE
+    is_loaded  	TRUE
+    quid       	"63682B2C0233"
+    defaults   	(object defaults
+	rightMargin 	0.250000
+	leftMargin 	0.250000
+	topMargin  	0.250000
+	bottomMargin 	0.500000
+	pageOverlap 	0.250000
+	clipIconLabels 	TRUE
+	autoResize 	TRUE
+	snapToGrid 	TRUE
+	gridX      	16
+	gridY      	16
+	defaultFont 	(object Font
+	    size       	10
+	    face       	"Arial"
+	    bold       	FALSE
+	    italics    	FALSE
+	    underline  	FALSE
+	    strike     	FALSE
+	    color      	0
+	    default_color 	TRUE)
+	showMessageNum 	1
+	showClassOfObject 	TRUE
+	notation   	"Unified")
+    root_usecase_package 	(object Class_Category "Use Case View"
+	quid       	"63682B2C0235"
+	exportControl 	"Public"
+	global     	TRUE
+	logical_models 	(list unit_reference_list)
+	logical_presentations 	(list unit_reference_list
+	    (object UseCaseDiagram "Main"
+		quid       	"63682B2C02B1"
+		title      	"Main"
+		zoom       	100
+		max_height 	28350
+		max_width  	21600
+		origin_x   	0
+		origin_y   	0
+		items      	(list diagram_item_list))))
+    root_category 	(object Class_Category "Logical View"
+	quid       	"63682B2C0234"
+	exportControl 	"Public"
+	global     	TRUE
+	subsystem  	"Component View"
+	quidu      	"63682B2C0236"
+	logical_models 	(list unit_reference_list
+	    (object Class "User"
+		quid       	"63682B2E0187"
+		stereotype 	"Actor")
+	    (object UseCase "sendVerificationRequest"
+		quid       	"63682B370204")
+	    (object UseCase "loginwithVerifiedMobile"
+		quid       	"63682B4102C0")
+	    (object UseCase "takeQRCode"
+		quid       	"63682B4E02FE")
+	    (object UseCase "scanQRCode"
+		quid       	"63682B5500CC")
+	    (object UseCase "viewAttendance"
+		quid       	"63682B5C002F")
+	    (object UseCase "logout"
+		quid       	"63682B660149")
+	    (object Association "$UNNAMED$0"
+		quid       	"63682B700149"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$1"
+			quid       	"63682B7100CC"
+			supplier   	"Logical View::sendVerificationRequest"
+			quidu      	"63682B370204"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$2"
+			quid       	"63682B7100CD"
+			supplier   	"Logical View::User"
+			quidu      	"63682B2E0187"
+			is_navigable 	TRUE)))
+	    (object Association "$UNNAMED$3"
+		quid       	"63682B740129"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$4"
+			quid       	"63682B750000"
+			supplier   	"Logical View::loginwithVerifiedMobile"
+			quidu      	"63682B4102C0"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$5"
+			quid       	"63682B750001"
+			supplier   	"Logical View::User"
+			quidu      	"63682B2E0187"
+			is_navigable 	TRUE)))
+	    (object Association "$UNNAMED$6"
+		quid       	"63682B760252"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$7"
+			quid       	"63682B7700FA"
+			supplier   	"Logical View::takeQRCode"
+			quidu      	"63682B4E02FE"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$8"
+			quid       	"63682B7700FB"
+			supplier   	"Logical View::User"
+			quidu      	"63682B2E0187"
+			is_navigable 	TRUE)))
+	    (object Association "$UNNAMED$9"
+		quid       	"63682B78034C"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$10"
+			quid       	"63682B790223"
+			supplier   	"Logical View::scanQRCode"
+			quidu      	"63682B5500CC"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$11"
+			quid       	"63682B790224"
+			supplier   	"Logical View::User"
+			quidu      	"63682B2E0187"
+			is_navigable 	TRUE)))
+	    (object Association "$UNNAMED$12"
+		quid       	"63682B7B01F4"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$13"
+			quid       	"63682B7C0197"
+			supplier   	"Logical View::viewAttendance"
+			quidu      	"63682B5C002F"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$14"
+			quid       	"63682B7C0198"
+			supplier   	"Logical View::User"
+			quidu      	"63682B2E0187"
+			is_navigable 	TRUE)))
+	    (object Association "$UNNAMED$15"
+		quid       	"63682B7E0223"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$16"
+			quid       	"63682B7F01B6"
+			supplier   	"Logical View::logout"
+			quidu      	"63682B660149"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$17"
+			quid       	"63682B7F01B7"
+			supplier   	"Logical View::User"
+			quidu      	"63682B2E0187"
+			is_navigable 	TRUE))))
+	logical_presentations 	(list unit_reference_list
+	    (object ClassDiagram "Main"
+		quid       	"63682B2C0252"
+		title      	"Main"
+		zoom       	100
+		max_height 	28350
+		max_width  	21600
+		origin_x   	0
+		origin_y   	0
+		items      	(list diagram_item_list
+		    (object UseCaseView "Logical View::sendVerificationRequest" @1
+			location   	(1200, 304)
+			label      	(object ItemLabel
+			    Parent_View 	@1
+			    location   	(1200, 442)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	633
+			    justify    	0
+			    label      	"sendVerificationRequest")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	12058623
+			quidu      	"63682B370204"
+			height     	118
+			autoResize 	TRUE)
+		    (object UseCaseView "Logical View::loginwithVerifiedMobile" @2
+			location   	(1184, 544)
+			label      	(object ItemLabel
+			    Parent_View 	@2
+			    location   	(1184, 682)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	633
+			    justify    	0
+			    label      	"loginwithVerifiedMobile")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	12058623
+			quidu      	"63682B4102C0"
+			height     	118
+			autoResize 	TRUE)
+		    (object UseCaseView "Logical View::takeQRCode" @3
+			location   	(1184, 768)
+			label      	(object ItemLabel
+			    Parent_View 	@3
+			    location   	(1184, 906)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	633
+			    justify    	0
+			    label      	"takeQRCode")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	12058623
+			quidu      	"63682B4E02FE"
+			height     	118
+			autoResize 	TRUE)
+		    (object UseCaseView "Logical View::scanQRCode" @4
+			location   	(1184, 992)
+			label      	(object ItemLabel
+			    Parent_View 	@4
+			    location   	(1184, 1130)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	633
+			    justify    	0
+			    label      	"scanQRCode")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	12058623
+			quidu      	"63682B5500CC"
+			height     	118
+			autoResize 	TRUE)
+		    (object UseCaseView "Logical View::viewAttendance" @5
+			location   	(1184, 1232)
+			label      	(object ItemLabel
+			    Parent_View 	@5
+			    location   	(1184, 1370)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	633
+			    justify    	0
+			    label      	"viewAttendance")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	12058623
+			quidu      	"63682B5C002F"
+			height     	118
+			autoResize 	TRUE)
+		    (object ClassView "Class" "Logical View::User" @6
+			ShowCompartmentStereotypes 	TRUE
+			IncludeAttribute 	TRUE
+			IncludeOperation 	TRUE
+			location   	(224, 832)
+			label      	(object ItemLabel
+			    Parent_View 	@6
+			    location   	(224, 992)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	327
+			    justify    	0
+			    label      	"User")
+			icon       	"Actor"
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	12058623
+			quidu      	"63682B2E0187"
+			annotation 	8
+			autoResize 	TRUE)
+		    (object AssociationViewNew "$UNNAMED$0" @7
+			location   	(633, 607)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"63682B700149"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$1" @8
+				Parent_View 	@7
+				location   	(345, -209)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"63682B7100CC"
+				client     	@7
+				supplier   	@1
+				line_style 	0)
+			    (object RoleView "$UNNAMED$2" @9
+				Parent_View 	@7
+				location   	(345, -209)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"63682B7100CD"
+				client     	@7
+				supplier   	@6
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$3" @10
+			location   	(631, 707)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"63682B740129"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$4" @11
+				Parent_View 	@10
+				location   	(407, -125)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"63682B750000"
+				client     	@10
+				supplier   	@2
+				line_style 	0)
+			    (object RoleView "$UNNAMED$5" @12
+				Parent_View 	@10
+				location   	(407, -125)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"63682B750001"
+				client     	@10
+				supplier   	@6
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$6" @13
+			location   	(677, 798)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"63682B760252"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$7" @14
+				Parent_View 	@13
+				location   	(453, -34)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"63682B7700FA"
+				client     	@13
+				supplier   	@3
+				line_style 	0)
+			    (object RoleView "$UNNAMED$8" @15
+				Parent_View 	@13
+				location   	(453, -34)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"63682B7700FB"
+				client     	@13
+				supplier   	@6
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$9" @16
+			location   	(677, 905)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"63682B78034C"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$10" @17
+				Parent_View 	@16
+				location   	(453, 73)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"63682B790223"
+				client     	@16
+				supplier   	@4
+				line_style 	0)
+			    (object RoleView "$UNNAMED$11" @18
+				Parent_View 	@16
+				location   	(453, 73)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"63682B790224"
+				client     	@16
+				supplier   	@6
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$12" @19
+			location   	(677, 1019)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"63682B7B01F4"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$13" @20
+				Parent_View 	@19
+				location   	(453, 187)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"63682B7C0197"
+				client     	@19
+				supplier   	@5
+				line_style 	0)
+			    (object RoleView "$UNNAMED$14" @21
+				Parent_View 	@19
+				location   	(453, 187)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"63682B7C0198"
+				client     	@19
+				supplier   	@6
+				line_style 	0)))
+		    (object UseCaseView "Logical View::logout" @22
+			location   	(1184, 1472)
+			label      	(object ItemLabel
+			    Parent_View 	@22
+			    location   	(1184, 1610)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	633
+			    justify    	0
+			    label      	"logout")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	12058623
+			quidu      	"63682B660149"
+			height     	118
+			autoResize 	TRUE)
+		    (object AssociationViewNew "$UNNAMED$15" @23
+			location   	(688, 1141)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"63682B7E0223"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$16" @24
+				Parent_View 	@23
+				location   	(464, 309)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"63682B7F01B6"
+				client     	@23
+				supplier   	@22
+				line_style 	0)
+			    (object RoleView "$UNNAMED$17" @25
+				Parent_View 	@23
+				location   	(464, 309)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"63682B7F01B7"
+				client     	@23
+				supplier   	@6
+				line_style 	0)))))))
+    root_subsystem 	(object SubSystem "Component View"
+	quid       	"63682B2C0236"
+	physical_models 	(list unit_reference_list)
+	physical_presentations 	(list unit_reference_list
+	    (object Module_Diagram "Main"
+		quid       	"63682B2C02B0"
+		title      	"Main"
+		zoom       	100
+		max_height 	28350
+		max_width  	21600
+		origin_x   	0
+		origin_y   	0
+		items      	(list diagram_item_list))))
+    process_structure 	(object Processes
+	quid       	"63682B2C0237"
+	ProcsNDevs 	(list
+	    (object Process_Diagram "Deployment View"
+		quid       	"63682B2C0239"
+		title      	"Deployment View"
+		zoom       	100
+		max_height 	28350
+		max_width  	21600
+		origin_x   	0
+		origin_y   	0
+		items      	(list diagram_item_list))))
+    properties 	(object Properties
+	quid       	"63682B2C0238"))
